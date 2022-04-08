@@ -15,4 +15,8 @@ This vision is underpinned by the below strategic elements:
 * HIPPA compliance while using data for any kind of ML/AI-based applications.
 
 # High-level Data Architecture & Data Analysis
+As part of development efforts, the Centura data science team will use Azure ML for the development and hosting of ML-based models, other tools, and technology we will always evaluate and make use of it. 
+
+![MicrosoftTeams-image](https://user-images.githubusercontent.com/98472666/162460473-ed54708f-8e92-4550-aa62-60b88920214a.png)
+
 
